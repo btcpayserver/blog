@@ -18,7 +18,7 @@ We are releasing **BTCPay Server 2.5.0**. You can now choose separate languages 
 
 We committed to prioritizing security fixes in our [response to the August incident](/btcpay-server-security-incident-response-and-next-steps/).
 
-Since 2.4.7, we’ve closed over **180 security advisory reports** across BTCPay Server and `BTCPayServer.Lightning`.
+Since 2.4.7, we’ve closed over **180 security advisory reports** across multiple repositories.
 
 Thank you to [Anthropic](https://www.anthropic.com/) for giving us early access to advanced models for security research and sharing findings through its [OSS Scanner program](https://red.anthropic.com/oss-scanner/). That gave us a chance to find and fix vulnerabilities before attackers could use the same capabilities against BTCPay Server.
 
@@ -26,9 +26,9 @@ We’ve also reviewed reports from [independent researchers](#-thank-you), [Proj
 
 ### BTCPay Warden
 
-Kukks and Prem AI developed **BTCPay Warden**, our self-hosted tool for reviewing code and handling security reports. We use it to run AI-assisted source reviews across BTCPay Server’s repositories, check dependencies for known vulnerabilities and bring in reports from email, external scanners and GitHub.
+[Kukks](https://x.com/MrKukks) and Prem AI developed **BTCPay Warden**, our self-hosted tool for reviewing code and triaging security reports. We use it to run AI-assisted source reviews across BTCPay Server’s repositories, check dependencies for known vulnerabilities and bring in reports from email, external scanners and GitHub.
 
-Warden can check a report against the code revision it describes and suggest matches with findings we already track. Maintainers decide which reports describe the same issue and can file a finding privately on GitHub for triage or link it to an existing advisory. Warden keeps the source and review history with each finding so we can trace what was checked and revisit it after a fix. We’d consider open sourcing Warden if other open source teams want to use it.
+Warden can check a report against the code revision it describes and suggest matches with findings we already track. Maintainers decide which reports are valid, which are false positives and which describe the same issue. They can file a finding privately on GitHub for triage or link it to an existing advisory. Warden keeps the source and review history with each finding so we can trace what was checked and revisit it after a fix. We’d consider open sourcing Warden if other open source teams want to use it.
 
 ### Security Switch
 
