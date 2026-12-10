@@ -12,7 +12,7 @@ tags:
 coverImage: "/images/btcpay-2-5-featured.png"
 ---
 
-We are releasing **BTCPay Server 2.5.0**. You can now choose separate languages for your dashboard and storefront, control how long invoice and receipt links stay public, and set expiry dates and request restrictions on API keys. We’ve also simplified the Installed Plugins page and added an option to turn off the admin interface on servers managed through the API. This release includes security fixes, and we recommend that all server operators update. We’re also launching **Security Switch**, a new plugin that can lock down your server or disable an affected plugin when a security advisory applies.
+We are releasing **BTCPay Server 2.5.0**. You can now choose separate languages for your dashboard and storefront, control how long invoice and receipt links stay public, and set expiry dates and request restrictions on API keys. We’ve also simplified the Installed Plugins page and added an option to turn off the admin interface on servers managed through the API. This release includes security fixes, and we recommend that all server operators update. 
 
 ## 🛡️ Security
 
@@ -36,7 +36,7 @@ We’re going to **open source Warden** so anyone can run it on their own projec
 
 ### New plugin: Security Switch
 
-Kukks built **Security Switch** to protect your server when a security advisory affects it and you aren’t around to respond. It works as a kill switch for affected plugins and can lock down BTCPay Server itself.
+Kukks built [Security Switch]((https://plugin-builder.btcpayserver.org/public/plugins/security-switch)) to protect your server when a security advisory affects it and you aren’t around to respond. It works as a kill switch for affected plugins and can lock down BTCPay Server itself.
 
 Every hour, Security Switch checks BTCPay’s public advisory feed against the versions of BTCPay Server and the plugins you run. When an advisory applies, it alerts your server admins and, depending on your settings, it can:
 
@@ -44,9 +44,9 @@ Every hour, Security Switch checks BTCPay’s public advisory feed against the v
 - **Put BTCPay Server into lockdown mode** when the advisory affects BTCPay Server itself. Checkout and regular web and API access pause until the server is updated or an admin overrides the advisory, while background services keep running. Server admins can still sign in, review the advisory and request an update on supported deployments. This is also on by default, but you can opt out.
 - **Update automatically**, if you opt in. You can turn on automatic updates for BTCPay Server on supported deployments and for each plugin separately. Once on, Security Switch installs regular releases as well as security fixes. Both are off by default.
 
-By default, Security Switch acts only on critical advisories, and you can lower that threshold. Every matching advisory still appears in your notifications. You can also turn on lockdown mode yourself at any time, for example if you suspect your server has been compromised. Manual lockdown stays on through restarts until you turn it off.
+By default, the plugin acts only on critical advisories, and you can lower that threshold. Every matching advisory still appears in your notifications. You can also turn on lockdown mode yourself at any time, for example if you suspect your server has been compromised. Manual lockdown stays on through restarts until you turn it off.
 
-The feed is published from the public [btcpayserver/advisories](https://github.com/btcpayserver/advisories) repository, and every change to it needs an approving review. Security Switch requires BTCPay Server 2.4.7 or later. See the [plugin listing](https://plugin-builder.btcpayserver.org/public/plugins/security-switch) and [Kukks’s video demo](https://www.youtube.com/watch?v=4TAsYxTK7sY).
+The feed is published from the public [btcpayserver/advisories](https://github.com/btcpayserver/advisories) repository, and every change to it needs an approving review. Security Switch requires BTCPay Server 2.4.7 or later. Check [Kukks’s video demo](https://www.youtube.com/watch?v=4TAsYxTK7sY).
 
 ## 🌍 Translation improvements
 
