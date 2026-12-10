@@ -6,7 +6,7 @@ Based on the [VuePress blog plugin](https://vuepress-plugin-blog.ulivz.com/guide
 
 ## Build the blog locally
 
-In order to build the website locally, you'll need [Node.js](https://nodejs.org/) >= 14 (or basically the latest LTS version).
+Use [Node.js 22](https://nodejs.org/) to match the CI build. If you use nvm, run `nvm use` from this directory.
 A prerequisite for the `setup-deps.sh` script is [jq](https://stedolan.github.io/jq/).
 
 The setup is straight forward:
