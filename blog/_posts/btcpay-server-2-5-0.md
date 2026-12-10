@@ -1,6 +1,6 @@
 ---
 title: "BTCPay Server 2.5.0: Storefront Languages, Plugin Management and Security Fixes"
-date: 2026-12-09
+date: 2026-12-10
 author: Pavlenex
 category:
   - "releases"
