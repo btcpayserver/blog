@@ -12,7 +12,7 @@ tags:
 coverImage: "/images/btcpay-2-5-featured.png"
 ---
 
-We are releasing **BTCPay Server 2.5.0**. You can now choose separate languages for your dashboard and storefront, control how long invoice and receipt links stay public, and set expiry dates and request restrictions on API keys. We’ve also simplified the Installed Plugins page and added an option to turn off the admin interface on servers managed through the API. This release includes security fixes, and we recommend that all server operators update.
+We are releasing **BTCPay Server 2.5.0**. You can now choose separate languages for your dashboard and storefront, control how long invoice and receipt links stay public, and set expiry dates and request restrictions on API keys. We’ve also simplified the Installed Plugins page and added an option to turn off the admin interface on servers managed through the API. This release includes security fixes, and we recommend that all server operators update. We’re also launching **Security Switch**, a new plugin that can lock down your server or disable an affected plugin when a security advisory applies.
 
 ## 🛡️ Security
 
@@ -26,13 +26,27 @@ We’ve also reviewed reports from [independent researchers](#-thank-you), [Proj
 
 ### BTCPay Warden
 
-[Kukks](https://x.com/MrKukks) and Prem AI developed **BTCPay Warden**, our self-hosted tool for reviewing code and triaging security reports. We use it to run AI-assisted source reviews across BTCPay Server’s repositories, check dependencies for known vulnerabilities and bring in reports from email, external scanners and GitHub.
+We built **BTCPay Warden** in collaboration with [Ark Labs](https://arklabs.xyz/) and Prem AI to keep up with the reports. It’s our self-hosted security review tool for BTCPay Server and the projects around it, including NBitcoin, our e-commerce integrations, Plugin Builder and the Docker deployment.
 
-Warden can check a report against the code revision it describes and suggest matches with findings we already track. Maintainers decide which reports are valid, which are false positives and which describe the same issue. They can file a finding privately on GitHub for triage or link it to an existing advisory. Warden keeps the source and review history with each finding so we can trace what was checked and revisit it after a fix. We’d consider open sourcing Warden if other open source teams want to use it.
+Warden uses AI models to review source code and looks for the authorization and payment-logic bugs that pattern-matching scanners tend to miss. It tries to disprove its own findings against the code before we look at them, and it checks our dependencies for known vulnerabilities every day.
 
-### Security Switch
+Reports from GitHub, email and external scanners land in the same place. Warden checks each one against the code revision it describes and points out findings we already track, so maintainers can decide what’s a duplicate. We can then file a finding privately on GitHub or link it to an existing advisory, and re-check it once a fix lands.
 
-If a critical advisory affects your server while you’re away, **Security Switch** can put BTCPay Server into recovery mode. Checkout and regular web and API access pause, and admins can still sign in, review the advisory and request an update on supported deployments. Kukks built this optional plugin to check BTCPay’s public advisory feed against the versions of BTCPay Server and plugins you run. It alerts admins when an advisory applies and can disable an affected plugin. You can set the minimum severity for automatic action, start a lockdown manually and opt into automatic updates where supported. See the [plugin listing](https://plugin-builder.btcpayserver.org/public/plugins/security-switch) and [Kukks’s video demo](https://www.youtube.com/watch?v=4TAsYxTK7sY).
+We’re going to **open source Warden** so anyone can run it on their own projects.
+
+### New plugin: Security Switch
+
+Kukks built **Security Switch** to protect your server when a security advisory affects it and you aren’t around to respond. It works as a kill switch for affected plugins and can lock down BTCPay Server itself.
+
+Every hour, Security Switch checks BTCPay’s public advisory feed against the versions of BTCPay Server and the plugins you run. When an advisory applies, it alerts your server admins and, depending on your settings, it can:
+
+- **Disable the affected plugin.** This is on by default, but you can opt out.
+- **Put BTCPay Server into lockdown mode** when the advisory affects BTCPay Server itself. Checkout and regular web and API access pause until the server is updated or an admin overrides the advisory, while background services keep running. Server admins can still sign in, review the advisory and request an update on supported deployments. This is also on by default, but you can opt out.
+- **Update automatically**, if you opt in. You can turn on automatic updates for BTCPay Server on supported deployments and for each plugin separately. Once on, Security Switch installs regular releases as well as security fixes. Both are off by default.
+
+By default, Security Switch acts only on critical advisories, and you can lower that threshold. Every matching advisory still appears in your notifications. You can also turn on lockdown mode yourself at any time, for example if you suspect your server has been compromised. Manual lockdown stays on through restarts until you turn it off.
+
+The feed is published from the public [btcpayserver/advisories](https://github.com/btcpayserver/advisories) repository, and every change to it needs an approving review. Security Switch requires BTCPay Server 2.4.7 or later. See the [plugin listing](https://plugin-builder.btcpayserver.org/public/plugins/security-switch) and [Kukks’s video demo](https://www.youtube.com/watch?v=4TAsYxTK7sY).
 
 ## 🌍 Translation improvements
 
