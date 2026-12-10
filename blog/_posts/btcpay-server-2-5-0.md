@@ -18,7 +18,7 @@ We are releasing **BTCPay Server 2.5.0**. You can now choose separate languages 
 
 We committed to prioritizing security fixes in our [response to the August incident](/btcpay-server-security-incident-response-and-next-steps/).
 
-Since 2.4.7, we’ve closed over **180 security advisory reports** across multiple repositories.
+Since September, we’ve closed more than **380 security advisory reports**, over 180 of them since 2.4.7. In the same period, we’ve worked through nearly **2,000 findings** in [BTCPay Warden](#btcpay-warden): we fixed more than 1,100 and ruled out over 800 as false positives or duplicates.
 
 Thank you to [Anthropic](https://www.anthropic.com/) for giving us early access to advanced models for security research and sharing findings through its [OSS Scanner program](https://red.anthropic.com/oss-scanner/). That gave us a chance to find and fix vulnerabilities before attackers could use the same capabilities against BTCPay Server.
 
