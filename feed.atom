@@ -2,18 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://blog.btcpayserver.org</id>
     <title>BTCPay Server Blog</title>
-    <updated>2026-11-02T14:23:27.053Z</updated>
+    <updated>2026-12-10T18:11:14.434Z</updated>
     <generator>https://github.com/webmasterish/vuepress-plugin-feed</generator>
     <link rel="alternate" href="https://blog.btcpayserver.org"/>
     <link rel="self" href="https://blog.btcpayserver.org/feed.atom"/>
     <subtitle>Official BTCPay Server Blog</subtitle>
+    <entry>
+        <title type="html"><![CDATA[BTCPay Server 2.5.0: Storefront Languages, Plugin Management and Security Fixes]]></title>
+        <id>https://blog.btcpayserver.org/btcpay-server-2-5-0/</id>
+        <link href="https://blog.btcpayserver.org/btcpay-server-2-5-0/">
+        </link>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We are releasing BTCPay Server 2.5.0. You can now choose separate languages for your dashboard and storefront, control how long invoice and receipt links stay public, and set expiry dates and request restrictions on API keys. We’ve also simplified the Installed Plugins page and added an option to turn off the admin interface on servers managed through the API. This release includes security fixes, and we recommend that all server operators update.]]></summary>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Security Incident Affecting BTCPay Server 2.4.1 and Earlier]]></title>
         <id>https://blog.btcpayserver.org/btcpay-server-security-incident-2-4-1-and-earlier/</id>
         <link href="https://blog.btcpayserver.org/btcpay-server-security-incident-2-4-1-and-earlier/">
         </link>
         <updated>2026-11-02T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[On 1 November 2026, we received reports of Bitcoin and Litecoin being stolen from hot wallets on BTCPay Server. A hot wallet stores the keys needed to spend funds on the server itself.]]></summary>
+        <summary type="html"><![CDATA[To check your version, log in and look at the bottom of the page.]]></summary>
     </entry>
     <entry>
         <title type="html"><![CDATA[BTCPay Server 2.4.5: Security Hardening and a Leaner Docker Deployment]]></title>
@@ -21,7 +29,7 @@
         <link href="https://blog.btcpayserver.org/btcpay-server-2-4-5/">
         </link>
         <updated>2026-10-05T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[BTCPay Server 2.4.5 adds security hardening around Lightning and LNURL, along with performance improvements that make invoices faster to generate. See the full release notes for all changes.]]></summary>
+        <summary type="html"><![CDATA[BTCPay Server's Docker deployment has accumulated many optional services over the years. Some were useful experiments, some served projects that are no longer maintained, and others were enabled by default even when most operators did not use them.]]></summary>
     </entry>
     <entry>
         <title type="html"><![CDATA[BTCPay Server 2.4.4: Security Update]]></title>

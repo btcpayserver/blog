@@ -6,17 +6,24 @@
     "description": "Official BTCPay Server Blog",
     "items": [
         {
+            "id": "https://blog.btcpayserver.org/btcpay-server-2-5-0/",
+            "url": "https://blog.btcpayserver.org/btcpay-server-2-5-0/",
+            "title": "BTCPay Server 2.5.0: Storefront Languages, Plugin Management and Security Fixes",
+            "summary": "We are releasing BTCPay Server 2.5.0. You can now choose separate languages for your dashboard and storefront, control how long invoice and receipt links stay public, and set expiry dates and request restrictions on API keys. We’ve also simplified the Installed Plugins page and added an option to turn off the admin interface on servers managed through the API. This release includes security fixes, and we recommend that all server operators update.",
+            "date_modified": "2026-12-10T00:00:00.000Z"
+        },
+        {
             "id": "https://blog.btcpayserver.org/btcpay-server-security-incident-2-4-1-and-earlier/",
             "url": "https://blog.btcpayserver.org/btcpay-server-security-incident-2-4-1-and-earlier/",
             "title": "Security Incident Affecting BTCPay Server 2.4.1 and Earlier",
-            "summary": "On 1 November 2026, we received reports of Bitcoin and Litecoin being stolen from hot wallets on BTCPay Server. A hot wallet stores the keys needed to spend funds on the server itself.",
+            "summary": "To check your version, log in and look at the bottom of the page.",
             "date_modified": "2026-11-02T00:00:00.000Z"
         },
         {
             "id": "https://blog.btcpayserver.org/btcpay-server-2-4-5/",
             "url": "https://blog.btcpayserver.org/btcpay-server-2-4-5/",
             "title": "BTCPay Server 2.4.5: Security Hardening and a Leaner Docker Deployment",
-            "summary": "BTCPay Server 2.4.5 adds security hardening around Lightning and LNURL, along with performance improvements that make invoices faster to generate. See the full release notes for all changes.",
+            "summary": "BTCPay Server's Docker deployment has accumulated many optional services over the years. Some were useful experiments, some served projects that are no longer maintained, and others were enabled by default even when most operators did not use them.",
             "date_modified": "2026-10-05T00:00:00.000Z"
         },
         {
