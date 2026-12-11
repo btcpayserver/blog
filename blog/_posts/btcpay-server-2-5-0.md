@@ -36,7 +36,7 @@ We’re going to **open source Warden** so anyone can run it on their own projec
 
 ### New plugin: Security Switch
 
-Kukks built [Security Switch]((https://plugin-builder.btcpayserver.org/public/plugins/security-switch)) to protect your server when a security advisory affects it and you aren’t around to respond. It works as a kill switch for affected plugins and can lock down BTCPay Server itself.
+Kukks built [Security Switch](https://plugin-builder.btcpayserver.org/public/plugins/security-switch) to protect your server when a security advisory affects it and you aren’t around to respond. It works as a kill switch for affected plugins and can lock down BTCPay Server itself.
 
 Every hour, Security Switch checks BTCPay’s public advisory feed against the versions of BTCPay Server and the plugins you run. When an advisory applies, it alerts your server admins and, depending on your settings, it can:
 
